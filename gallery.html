@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Browse BlingitOn's bespoke jewellery gallery." />
+  <title>Gallery | BlingitOn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" aria-label="Primary">
+    <div class="container flex-between">
+      <a class="brand" href="index.html">BlingitOn</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="process.html">Process</a></li>
+          <li><a class="active" href="gallery.html">Gallery</a></li>
+          <li><a href="journal.html">Journal</a></li>
+          <li><a href="contact.html" class="button button-outline">Enquire</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero gallery-hero">
+      <div class="container narrow">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Pieces that balance poetry with precision.</h1>
+        <p>Explore engagement rings, ceremonial jewels, modern heirlooms, and couture experiments handcrafted in our London atelier.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="filters-title">
+      <div class="container">
+        <div class="filters" role="group" aria-labelledby="filters-title">
+          <span id="filters-title" class="sr-only">Filter gallery</span>
+          <button class="filter-button is-active" data-filter="all">All</button>
+          <button class="filter-button" data-filter="rings">Rings</button>
+          <button class="filter-button" data-filter="necklaces">Necklaces</button>
+          <button class="filter-button" data-filter="bracelets">Bracelets</button>
+          <button class="filter-button" data-filter="earrings">Earrings</button>
+        </div>
+        <div class="masonry" data-gallery>
+          <figure class="masonry__item" data-category="rings">
+            <div class="masonry__image" data-img="aurora" aria-hidden="true"></div>
+            <figcaption>Aurora Halo Ring · Platinum · Oval diamond & sapphire halo</figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="necklaces">
+            <div class="masonry__image" data-img="serenade" aria-hidden="true"></div>
+            <figcaption>Serenade Cascade Necklace · 18ct white gold · Sri Lankan sapphires</figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="bracelets">
+            <div class="masonry__image" data-img="solstice" aria-hidden="true"></div>
+            <figcaption>Solstice Cuff · Brushed rose gold · Hidden birthstones</figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="earrings">
+            <div class="masonry__image" data-img="lyra" aria-hidden="true"></div>
+            <figcaption>Lyra Drop Earrings · Recycled platinum · Pear-cut diamonds</figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="rings">
+            <div class="masonry__image" data-img="noor" aria-hidden="true"></div>
+            <figcaption>Noor Signet · 18ct yellow gold · Hand-engraved cosmic motif</figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="necklaces">
+            <div class="masonry__image" data-img="solara" aria-hidden="true"></div>
+            <figcaption>Solara Pendant · Rose gold · Champagne diamond sunburst</figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="bracelets">
+            <div class="masonry__image" data-img="atlas" aria-hidden="true"></div>
+            <figcaption>Atlas Bangle · Platinum · Engraved coordinates</figcaption>
+          </figure>
+          <figure class="masonry__item" data-category="earrings">
+            <div class="masonry__image" data-img="eden" aria-hidden="true"></div>
+            <figcaption>Eden Climbers · White gold · Emerald gradient</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light" aria-labelledby="lookbook-title">
+      <div class="container grid-two">
+        <div>
+          <h2 id="lookbook-title">Request a digital lookbook</h2>
+          <p>Receive a curated PDF featuring designs tailored to your preferences, with pricing tiers and gemstone options.</p>
+          <a class="button" href="contact.html#enquiry">Request now</a>
+        </div>
+        <div class="quote-card">
+          <p>“The lookbook helped me shortlist designs before my appointment. It felt incredibly personalised.”</p>
+          <span>— Sophie R.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html">BlingitOn</a>
+        <p>Bespoke jewellery atelier crafting meaningful pieces from our Marylebone studio.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <p>54 Chiltern Street<br />London W1U 7QH</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:+442071234567">+44 (0)20 7123 4567</a><br /><a href="mailto:hello@blingiton.co.uk">hello@blingiton.co.uk</a></p>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <p><a href="#">Instagram</a> · <a href="#">Pinterest</a> · <a href="#">Journal</a></p>
+      </div>
+    </div>
+    <p class="footer-note">© <span id="year"></span> BlingitOn. All rights reserved.</p>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
